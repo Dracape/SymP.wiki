@@ -1,5 +1,5 @@
 # Flags
-**Short**: `-v`
+**Short**: `-v`  
 **Long**: `--verbose`
 
 # Details
