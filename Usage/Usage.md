@@ -4,12 +4,12 @@
 2: **Target**: The path to create symbolic link(s) in  
 
 ## Switches
-1. [**Help**](Help): Print a reference manual about usage of the program
-2. [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
-3. [**Blend**](Blend): Inherit access of the parent
-4. [**Occurrence**](Occurrence): Filter files based on whether the file in the source directory is also present in the target directory
-5. [**Resolution**](Resolution): Configure how the symbolic links are resolved
-6. [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
+- [**Help**](Help): Print a reference manual about usage of the program
+- [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
+- [**Blend**](Blend): Inherit access of the parent
+- [**Occurrence**](Occurrence): Filter files based on whether the file in the source directory is also present in the target directory
+- [**Resolution**](Resolution): Configure how the symbolic links are resolved
+- [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
 
 # Environment
 *SymP* has 2 types of environment variables for each one it supports
