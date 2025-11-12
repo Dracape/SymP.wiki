@@ -1,4 +1,4 @@
 # [Purpose](Home)
-# Usage](Usage)
+# [Usage](Usage)
 ## Switches
 - [Help](Help)
