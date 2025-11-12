@@ -12,6 +12,15 @@
 6. **Overwrites**: Change whether the user should be prompted to confirm each overwrite
 
 # Environment
+*SymP* has 2 types of environment variables for each one it supports
+1. **Generic**:
+    - **True values**:  `true` `1` `yes`
+    - **False values**: `false` `0` `no`
+2. **`SYMP_` prepended**: The value is treated as true if this variable is set (with any value)
+
+i.e., for a true value of the variable `VERBOSE`, you can either
+1. Set `VERBOSE` to one of `true` `1` `yes`
+2. Set `SYMP_VERBOSE` (value doesn't matter)
 ## Individual
 The environment variables accepted are:
 - **VERBOSE**: Show more information ([Switch](#Switches))
