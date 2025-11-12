@@ -1,5 +1,5 @@
 # Flags
-**Short**: `-o`
+**Short**: `-o`  
 **Long**:  `--occurrence`
 
 # Description
