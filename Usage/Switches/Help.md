@@ -14,11 +14,11 @@ Populate TARGET with the least amount of symbolic links as possible from SOURCE_
 __**Usage:**__ symp [OPTION] SOURCE_DIR TARGET
 
 __**Arguments:**__  
-    <paths>…
+    \<paths\>…
     
 __**Options:**__  
   **-h**, **--help**  
-	Print help  
+\	Print help  
   **-v**, **--verbose**  
 	Show more information  
 	(Environment: *SYMP_VERBOSE VERBOSE=*)  
