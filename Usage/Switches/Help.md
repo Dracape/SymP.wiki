@@ -38,4 +38,4 @@ __**Variables:**__
 	(Switch: *-v*, *--verbose*)  
   **SYMP_INTERACTIVE**, **INTERACTIVE**=[**1**|**true**|**yes**]  
 	Confirm overwrites interactively  
-	(Switch: --[*b*|*overwrites*]=[*i*|*interactive*])  
+	(Switch: --[*b*|*overwrites*]=[*i*|*interactive*])
