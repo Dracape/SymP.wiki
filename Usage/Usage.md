@@ -7,7 +7,7 @@
 - [**Help**](Help): Print a reference manual about usage of the program
 - [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
 - [**Blend**](Blend): Inherit access of the parent
-- [**Occurrence**](Occurrence): Filter files based on whether the file in the source directory is also present in the target directory
+- [**Occurrence**](Occurrence): Filter files based on their appearance in the target
 - [**Resolution**](Resolution): Configure how the symbolic links are resolved
 - [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
 

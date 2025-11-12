@@ -10,5 +10,5 @@ Inherit access attributes of the symbolic links' new parents
 - **Enable**
     * **Both**: `both` `true` `1` `yes` (default: empty flag)
     * **Individual**
-        - **Permission**: DAC permissions
-        - **Ownership**: User & Group ownerships
+        - **DAC permissions**: `p` `permission`
+        - **Ownership**: `o` `ownership`
