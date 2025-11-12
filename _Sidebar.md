@@ -3,3 +3,4 @@
 ## Switches
 - [Help](Help)
 - [Verbose](Verbose)
+- [Blend](Blend)
