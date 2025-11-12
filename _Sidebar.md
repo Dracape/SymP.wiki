@@ -2,3 +2,4 @@
 # [Usage](Usage)
 ## Switches
 - [Help](Help)
+- [Verbose](Verbose)
