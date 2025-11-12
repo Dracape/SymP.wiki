@@ -1,5 +1,5 @@
 # Flags
-**Short**: `-h`
+**Short**: `-h`  
 **Long**:  `--help`
 
 # Details
