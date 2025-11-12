@@ -5,7 +5,7 @@
 
 ## Switches
 1. [**Help**](Help): Print a reference manual about usage of the program
-2. [**Verbose**](Verbose): Show more information ([Environment](#Environment))
+2. [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
 3. [**Blend**](Blend): Inherit access of the parent
 4. [**Occurrence**](Occurrence): Filter files based on whether the file in the source directory is also present in the target directory
 5. [**Resolution**](Resolution): Configure how the symbolic links are resolved
@@ -23,5 +23,5 @@ i.e., for a true value of the variable `VERBOSE`, you can either
 2. Set `SYMP_VERBOSE` (value doesn't matter)
 ## Individual
 The environment variables accepted are:
-- **VERBOSE**: Show more information ([Switch](#Switches))
-- **INTERACTIVE**: Interactively confirm each overwrite ([Switch](#Switches): *Overwrites*)
+- **VERBOSE**: Show more information ([#Switch](#Switches))
+- **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches): *Overwrites*)
