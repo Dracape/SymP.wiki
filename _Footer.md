@@ -1,1 +1,1 @@
-See [usage](./usage)
+See [usage](Usage)

@@ -4,7 +4,7 @@
 2: **Target**: The path to create symbolic link(s) in  
 
 ## Switches
-1. [**Help**](Switches/Help.md): Print a reference manual about usage of the program
+1. [**Help**](Help): Print a reference manual about usage of the program
 2. **Verbose**: Show more information ([Environment](#Environment))
 3. **Blend**: Inherit access of the parent
 4. **Occurrence**: Filter files based on whether the file in the source directory is also present in the target directory
