@@ -1,5 +1,5 @@
 # Details
-Dual-choice type switches accept upto 2 values
+Dual-choice type switches accept upto 2 individual values
 
 # Types
 ## Individual

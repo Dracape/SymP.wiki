@@ -10,7 +10,7 @@
 - [**Single-Choice**](Single-Choice): An argument is necessary
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
     * [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
-- [**Multi-Choice**](Multi-Choice): Multiple arguments are accepted
+- [**Dual-Choice**](Dual-Choice): 2 individual values are accepted
     * [**Blend**](Blend): Inherit access of the parent
     * [**Occurrence**](Occurrence): Filter files based on their appearance in the target
 
