@@ -1,7 +1,12 @@
 # [Purpose](Home)
 # [Usage](Usage)
 ## Switches
-- [Help](Help)
-- [Verbose](Verbose)
-- [Blend](Blend)
-- [Occurrence](Occurrence)
+- No Choice
+    * [Help](Help)
+    * [Verbose](Verbose)
+- [Single-Choice](Single-Choice)
+    * [Resolution](Resolution)
+    * [Overwrites](Overwrites)
+- [Multi-Choice](Multi-Choice)
+    * [Blend](Blend)
+    * [Occurrence](Occurrence)
