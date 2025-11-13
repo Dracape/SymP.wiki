@@ -3,7 +3,7 @@
 **Long**:  `--resolution`
 
 # Details
-**Description**: Configure how symbolic links are resolved
+**Description**: Configure how symbolic links are resolved  
 **Type**: [Single-Choice](Single-Choice)
 
 # Individual Values

@@ -3,7 +3,7 @@
 **Long**:  `--occurrence`
 
 # Details
-**Description**: Filter files based on their appearance in the target
+**Description**: Filter files based on their appearance in the target  
 **Type**: Required [Dual-Choice](Dual-Choice)
 
 # Individual Values
