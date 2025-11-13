@@ -7,6 +7,6 @@
 - [Single-Choice](Single-Choice)
     * [Resolution](Resolution)
     * [Overwrites](Overwrites)
-- [Multi-Choice](Multi-Choice)
+- [Dual-Choice](Dual-Choice)
     * [Blend](Blend)
     * [Occurrence](Occurrence)
