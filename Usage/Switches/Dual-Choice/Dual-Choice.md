@@ -1,4 +1,4 @@
-# Details
+# Description
 Dual-choice type switches accept upto 2 individual values
 
 # Types
