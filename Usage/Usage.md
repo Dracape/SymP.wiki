@@ -9,7 +9,7 @@
     * [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
 - [**Single-Choice**](Single-Choice): A value is necessary
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
-    * [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
+    * [**Overwrites**](Overwrites): Change overwrite behavior
 - [**Dual-Choice**](Dual-Choice): 2 individual values are accepted
     * [**Blend**](Blend): Inherit access of the parent
     * [**Occurrence**](Occurrence): Filter files based on their appearance in the target
