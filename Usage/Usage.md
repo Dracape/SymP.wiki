@@ -7,7 +7,7 @@
 - **No Choice**
     * [**Help**](Help): Print a reference manual about usage of the program
     * [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
-- [**Single-Choice**](Single-Choice): An argument is necessary
+- [**Single-Choice**](Single-Choice): A value is necessary
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
     * [**Overwrites**](Overwrites): Change whether the user should be prompted to confirm each overwrite
 - [**Dual-Choice**](Dual-Choice): 2 individual values are accepted
@@ -15,7 +15,7 @@
     * [**Occurrence**](Occurrence): Filter files based on their appearance in the target
 
 > [!TIP]
-> The switch's argument (value) can also be the 1st character of the word
+> The switch's value can also be the 1st character of the word
 
 # Environment
 *SymP* has 2 types of environment variables for each one it supports
