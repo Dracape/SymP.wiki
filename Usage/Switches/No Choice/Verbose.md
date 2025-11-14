@@ -4,12 +4,12 @@
 
 # Details
 Shows more information about everything
-## [Help](Help)
+## [Help](Help "Switch: Help")
 Further shows information about environment variables
 ## Operation
 Outputs verbose logs about what is exactly being done
 ### Preview
-Logs when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration) file-hierarchy:
+Logs when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
 ```symp
 symp: Verified directory: dir
 symp: Unique file: link-dir/udir-l/

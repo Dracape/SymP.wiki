@@ -4,7 +4,7 @@
 
 # Details
 **Description**: Filter files based on their appearance in the target  
-**Type**: Required [Dual-Choice](Dual-Choice)
+**Type**: Required [Dual-Choice](Dual-Choice "Information common to all the switches of type: Dual-Choice")
 
 # Individual Values
 1. **`common`**: Present in the target (overwrite only)

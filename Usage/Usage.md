@@ -7,10 +7,10 @@
 - **No Choice**
     * [**Help**](Help): Print a reference manual about usage of the program
     * [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
-- [**Single-Choice**](Single-Choice): A value is necessary
+- [**Single-Choice**](Single-Choice "Information common to all the switches of the type: Single-Choice"): A value is necessary
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
     * [**Overwrites**](Overwrites): Change overwrite behavior
-- [**Dual-Choice**](Dual-Choice): 2 individual values are accepted
+- [**Dual-Choice**](Dual-Choice "Information common to all the switches of the type: Dual-Choice"): 2 individual values are accepted
     * [**Blend**](Blend): Inherit access of the parent
     * [**Occurrence**](Occurrence): Filter files based on their appearance in the target
 
@@ -29,5 +29,5 @@ i.e., for a true value of the variable `VERBOSE`, you can either
 2. Set `SYMP_VERBOSE` (value doesn't matter)
 ## Individual
 The environment variables accepted are:
-- **VERBOSE**: Show more information ([#Switch](#Switches))
-- **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches): *Overwrites*)
+- **VERBOSE**: Show more information ([#Switch](#Switches "Section above"))
+- **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches "Section above"): *Overwrites*)

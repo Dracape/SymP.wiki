@@ -4,7 +4,7 @@
 
 # Details
 **Description**: Change overwrite Behavior  
-**Type**: [Single-Choice](Single-Choice)
+**Type**: [Single-Choice](Single-Choice "Information common to all the switches of type: Single-Choice")
 
 # Individual Values
 1. **`force`**: No confirmation

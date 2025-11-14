@@ -8,5 +8,5 @@
 - `-fval`
 
 # Switches
-- [Resolution](Resolution)
-- [Overwrites](Overwrites)
+- [Resolution](Resolution "Configure how symlinks are resolved")
+- [Overwrites](Overwrites "Change overwrite behavior")

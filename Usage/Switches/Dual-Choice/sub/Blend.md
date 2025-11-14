@@ -4,7 +4,7 @@
 
 # Details
 **Description**: Inherit access attributes of the symbolic links' new parents  
-**Type**: Optional [Dual-Choice](Dual-Choice)
+**Type**: Optional [Dual-Choice](Dual-Choice "Information common to all the switches of type: Dual-Choice")
 
 # Values
 **Default**: Both
