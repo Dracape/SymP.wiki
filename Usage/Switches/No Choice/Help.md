@@ -1,14 +1,14 @@
-# Flags
+## Flags
 **Short**: `-h`  
 **Long**:  `--help`
 
-# Details
+## Details
 Display reference help text and exits, returning code: `0`
 
 This [switch](Usage#Switches "Usage#Switches") can be combined with the [Verbose](Verbose "Switch: Verbose") switch to further display information about [environment variables](Usage#Environment "Usage#Environment")
 
-# Preview
-## Main
+## Preview
+### Main
 Populate TARGET with the least amount of symbolic links as possible from SOURCE_DIR.
 
 __**Usage:**__ symp [OPTION] SOURCE_DIR TARGET
@@ -31,7 +31,7 @@ __**Options:**__
   **-O** [**i**|**f**], **--overwrites** [**interactive**|**force** (default)]  
 	Change overwrite confirmation behavior  
 	(Environment: *SYMP_INTERACTIVE INTERACTIVE=*)  
-## [Verbose](Verbose)  
+### [Verbose](Verbose)  
 __**Variables:**__  
   **SYMP_VERBOSE**, **VERBOSE**=[**1**|**true**|**yes**]  
 	Show more information  
