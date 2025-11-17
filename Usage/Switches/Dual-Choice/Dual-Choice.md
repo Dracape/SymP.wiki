@@ -1,11 +1,11 @@
-# Description
+## Description
 Dual-choice type switches accept upto 2 individual values
 
-# Types
-## Individual
+## Types
+### Individual
 - Values to these types of switches may be provided as individual values, and a combination of the values is used
 - These values are accepted with respect to each switch
-## Implicit
+### Implicit
 These values are absolute, and follow the following order of precedence (regardless of position)
 1. **None**: The flag is disregarded
     * `none`
@@ -18,6 +18,6 @@ These values are absolute, and follow the following order of precedence (regardl
     * `1`
     * `yes`
 
-# Switches
+## Switches
 - [Blend](Blend "Inherit access of parent")
 - [Occurrence](Occurrence "Filter files based on their occurrences")
