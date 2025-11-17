@@ -1,18 +1,18 @@
-# Flags
+## Flags
 **Short**: `-o`  
 **Long**:  `--occurrence`
 
-# Details
+## Details
 **Description**: Filter files based on their appearance in the target  
 **Type**: Required [Dual-Choice](Dual-Choice "Information common to all the switches of type: Dual-Choice")
 
-# Individual Values
+## Individual Values
 1. **`common`**: Present in the target (overwrite only)
 2. **`unique`**: Absent in the target (avoid overwrites)
 
-# Demonstration
+## Demonstration
 Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration) file-hierarchy:
-### Common
+#### Common
 ```tree
 🔗 same-dir → ../dir/same-dir
 🔗 same-file → ../dir/same-file
@@ -20,7 +20,7 @@ Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP
 └── 📄 subfile
 📄 ufile-l
 ```
-### Unique
+#### Unique
 ```tree
 📁 same-dir
 ├── 📁 a
