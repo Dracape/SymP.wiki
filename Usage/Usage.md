@@ -1,5 +1,5 @@
 # Arguments
-## Position
+## Positional
 1: **Source Directory**: The directory the symbolic links would point to  
 2: **Target**: The path to create symbolic link(s) in  
 
