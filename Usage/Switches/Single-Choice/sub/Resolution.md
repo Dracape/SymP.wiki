@@ -1,18 +1,18 @@
-# Flags
+## Flags
 **Short**: `-r`  
 **Long**:  `--resolution`
 
-# Details
+## Details
 **Description**: Configure how symbolic links are resolved  
 **Type**: [Single-Choice](Single-Choice "Information common to all switches of type: Single-Choice")
 
-# Individual Values
+## Individual Values
 1. **`relative`**: Point to the **relative** path of the source file (default)
 2. **`absolute`**: Point to the **absolute** path of the source file
 
-# Demonstration
+## Demonstration
 Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
-### Relative
+#### Relative
 ```tree
 📁 same-dir → ../dir/same-dir
 📄 same-file → ../dir/same-file
@@ -22,7 +22,7 @@ Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP
 📄 ufile-d → ../dir/ufile-d
 📄 ufile-l
 ```
-### Absolute
+#### Absolute
 ```tree
 📁 same-dir → /…/dir/same-dir
 📄 same-file → /…/dir/same-file
