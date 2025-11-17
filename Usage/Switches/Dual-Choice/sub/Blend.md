@@ -1,13 +1,13 @@
-# Flags
+## Flags
 **Short**: `-b`  
 **Long**: `--blend`
 
-# Details
+## Details
 **Description**: Inherit access attributes of the symbolic links' new parents  
 **Type**: Optional [Dual-Choice](Dual-Choice "Information common to all the switches of type: Dual-Choice")
 
-# Values
+## Values
 **Default**: Both
-## Individual
+### Individual
 1. **`ownership`**: User & Group  
 2. **`permission`**: Descretionary Access Control
