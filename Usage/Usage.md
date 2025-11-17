@@ -5,7 +5,7 @@
 
 ## Switches
 - **No Choice**
-    * [**Help**](Help): Print a reference manual about usage of the program
+    * [**Help**](Help): Print a reference manual
     * [**Verbose**](Verbose): Show more information ([#Environment](#Environment))
 - [**Single-Choice**](Single-Choice "Information common to all the switches of the type: Single-Choice"): A value is necessary
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
