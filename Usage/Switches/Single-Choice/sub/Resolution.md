@@ -10,6 +10,9 @@
 1. **`relative`**: Point to the **relative** path of the source file (default)
 2. **`absolute`**: Point to the **absolute** path of the source file
 
+> [!TIP]
+> This switch can be particularly useful even for usual whole-directory symlink operations (performed with  `ln --symbolic`)
+
 ## Demonstration
 Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
 #### Relative
