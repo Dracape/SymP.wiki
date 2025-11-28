@@ -1,5 +1,5 @@
 ## Details
-- Single-choice type switches only accept values a single, mandatory value
+- Single-choice type switches only accept a single, mandatory value
 - If provided multiple times, the last value is used
 
 ## Usage
