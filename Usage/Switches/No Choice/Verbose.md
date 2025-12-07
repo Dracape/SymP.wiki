@@ -10,7 +10,7 @@ Further shows information about environment variables
 Outputs verbose logs about what is exactly being done
 #### Preview
 Logs when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
-```symp
+```log
 symp: Verified directory: dir
 symp: Unique file: link-dir/udir-l/
 symp: Processing item: same-dir
