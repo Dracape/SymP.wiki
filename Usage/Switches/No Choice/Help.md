@@ -17,25 +17,17 @@ __**Arguments:**__
     \<paths\>…
     
 __**Options:**__  
-  **-h**, **--help**  
-	Print help  
-  **-v**, **--verbose**  
-	Show more information  
+  **-h**, **--help**																Print help  
+  **-v**, **--verbose**															Show more information  
 	(Environment: *SYMP_VERBOSE VERBOSE=*)  
-  **-b**, **--blend**  
-	Inherit access of the new parent  
-  **-o** [**c**|**u**], **--occurrence** [**common**|**unique**]  
-	Filter files based on their occurrences  
-  **-r** [**a**|**r**], **--resolution** [**absolute**|**relative** (default)]  
-	Configure symlink resolution  
-  **-O** [**i**|**f**], **--overwrites** [**interactive**|**force** (default)]  
-	Change overwrite confirmation behavior  
+  **-b**, **--blend**															Inherit access of the new parent  
+  **-o** [**c**|**u**], **--occurrence** [**common**|**unique**]					Filter files based on their occurrences  
+  **-r** [**a**|**r**], **--resolution** [**absolute**|**relative** (default)]	Configure symlink resolution  
+  **-O** [**i**|**f**], **--overwrites** [**interactive**|**force** (default)]	Change overwrite confirmation behavior  
 	(Environment: *SYMP_INTERACTIVE INTERACTIVE=*)  
 ### [Verbose](Verbose)  
 __**Variables:**__  
-  **SYMP_VERBOSE**, **VERBOSE**=[**1**|**true**|**yes**]  
-	Show more information  
+  **SYMP_VERBOSE**, **VERBOSE**=[**1**|**true**|**yes**]							Show more information  
 	(Switch: *-v*, *--verbose*)  
-  **SYMP_INTERACTIVE**, **INTERACTIVE**=[**1**|**true**|**yes**]  
-	Confirm overwrites interactively  
+  **SYMP_INTERACTIVE**, **INTERACTIVE**=[**1**|**true**|**yes**]					Confirm overwrites interactively  
 	(Switch: --[*b*|*overwrites*]=[*i*|*interactive*])
