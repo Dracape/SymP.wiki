@@ -14,25 +14,30 @@
 Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
 #### Common
 ```tree
-🔗 same-dir → ../dir/same-dir
-🔗 same-file → ../dir/same-file
-📁 udir-l
-└── 📄 subfile
-📄 ufile-l
+📁 common
+├── 🔗 same → 📁 original/common/same
+└── 📁 unique
+	 ├── 🔗 same → 📄 original/common/unique/same
+	 └── 📄 unique-l
+🔗 same → 📄 original/same
+📁 uniqued-l
+└── 📄 sub
+📄 uniquef-l
 ```
 #### Unique
 ```tree
-📁 same-dir
-├── 📁 a
-│   ├── 📄 afile-1
-│   └── 📄 afile-2
-└── 📁 b
-    ├── 📄 bfile-1
-    └── 📄 bfile-2
-📄 same-file
-🔗 udir-d → ../dir/udir-d
-📁 udir-l
-└── 📄 subfile
-🔗 ufile-d → ../dir/ufile-d
-📄 ufile-l
+📁 common
+├── 📁 same
+│	├── 📄 1
+│	└── 📄 2
+└── 📁 unique
+	 ├── 📄 same
+	 ├── 🔗 unique-d → 📄 original/common/unique/unique-d
+	 └── 📄 unique-l
+📄 same
+📁 uniqued-l
+└── 📄 sub
+🔗 uniqued-o → 📁 original/uniqued-o
+📄 uniquef-l
+🔗 uniquef-o → 📄 original/uniquef-o
 ```
