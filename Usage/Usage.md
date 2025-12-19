@@ -11,7 +11,7 @@
     * [**Resolution**](Resolution): Configure how the symbolic links are resolved
     * [**Overwrites**](Overwrites): Change overwrite behavior
 - [**Dual-Choice**](Dual-Choice "Information common to all the switches of the type: Dual-Choice"): 2 individual values are accepted
-    * [**Blend**](Blend): Inherit access of the parent
+    * [**Blend**](Blend): Inherit access attributes of the parent
     * [**Occurrence**](Occurrence): Filter files based on their appearance in the target
 
 > [!TIP]

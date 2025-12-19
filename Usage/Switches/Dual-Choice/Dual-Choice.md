@@ -19,5 +19,5 @@ These values are absolute, and follow the following order of precedence (regardl
     * `yes`
 
 ## Switches
-- [Blend](Blend "Inherit access of parent")
+- [Blend](Blend "Inherit access attributes of parent")
 - [Occurrence](Occurrence "Filter files based on their occurrences")

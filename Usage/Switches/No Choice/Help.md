@@ -20,7 +20,7 @@ __**Options:**__
   **-h**, **--help**																Print help  
   **-v**, **--verbose**															Show more information  
 	(Environment: *SYMP_VERBOSE VERBOSE=*)  
-  **-b**, **--blend**															Inherit access of the new parent  
+  **-b**, **--blend**															Inherit access attributes of the new parent  
   **-o** [**c**|**u**], **--occurrence** [**common**|**unique**]					Filter files based on their occurrences  
   **-r** [**a**|**r**], **--resolution** [**absolute**|**relative** (default)]	Configure symlink resolution  
   **-O** [**i**|**f**], **--overwrites** [**interactive**|**force** (default)]	Change overwrite confirmation behavior  
