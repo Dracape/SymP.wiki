@@ -4,4 +4,4 @@
 This means that if there are 2 directories that have the same name and child files (i.e., the directory is a *pure* subset), they will be *SymP*linked as a whole  
 Meaning that any changes to that directory (in either the source or target) after-wards would also appear in the other places  
 This is just like doing `ln -s`, but recursively based on the rules above  
-In other words, it *SymP*links files with the fewest symlinks as possible
+In other words, it *SymP*links files with the fewest *SymP*links as possible
