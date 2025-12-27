@@ -30,4 +30,4 @@ i.e., for a true value of the variable `VERBOSE`, you can either
 ## Individual
 The environment variables accepted are:
 - **VERBOSE**: Show more information ([#Switch](#Switches "Section above"))
-- **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches "Section above"): *Overwrites*)
+- **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches "Section above"): [*Overwrites*](Overwrites))
