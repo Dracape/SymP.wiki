@@ -29,5 +29,5 @@ i.e., for a true value of the variable `VERBOSE`, you can either
 2. Set `SYMP_VERBOSE` (value doesn't matter)
 ## Individual
 The environment variables accepted are:
-- **VERBOSE**: Show more information ([#Switch](#Switches "Section above"))
+- **VERBOSE**: Show more information ([#Switch](#Switches "Section above"): [*Verbose*](Verbose))
 - **INTERACTIVE**: Interactively confirm each overwrite ([#Switch](#Switches "Section above"): [*Overwrites*](Overwrites))
