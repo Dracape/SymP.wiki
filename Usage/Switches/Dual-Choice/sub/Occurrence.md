@@ -11,7 +11,7 @@
 2. **`unique`**: Absent in the target (avoid overwrites)
 
 ## Demonstration
-Trees of `link-dir/` when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
+Trees of `link-dir/` when executed on the [demo](https://github.com/Drazape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
 #### Common
 ```tree
 📁 common

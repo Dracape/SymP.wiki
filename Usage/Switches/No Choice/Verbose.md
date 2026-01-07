@@ -9,7 +9,7 @@ Further shows information about environment variables
 ### Operation
 Outputs verbose logs about what is exactly being done
 #### Preview
-Logs when executed on the [demo](https://github.com/Dracape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
+Logs when executed on the [demo](https://github.com/Drazape/SymP/blob/main/README.md#demonstration "File-hierarchy used in demonstration below (Repository's README)") file-hierarchy:
 ```log
 symp: Verified directory: original
 symp: Unique file: link/common/unique/unique-l
